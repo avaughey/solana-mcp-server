@@ -6,6 +6,18 @@ Works with **Claude Desktop**, **Cursor**, **Windsurf**, and any other MCP-compa
 
 ---
 
+## Need a custom Solana tool, wallet tracker, or NFT data pipeline?
+
+This is an open-source reference implementation. If you need a **production-grade** Solana wallet tracker, NFT analytics tool, floor-price alerter, or Claude-powered on-chain assistant — built for your specific use case and delivered in 3 days — I build them as a fixed-price productized service.
+
+→ **[Hire me on Upwork — Solana Wallet Tracker / NFT Data Tool (from $250, 3-day delivery)](https://www.upwork.com/services/product/development-it-a-solana-wallet-tracker-or-nft-data-tool-with-ai-integration-2052508545917138519)**
+
+I've operated a solo Ethereum validator and built production AI agents — that's a rare combination of on-chain depth and AI tooling experience.
+
+→ **[Need a custom MCP server for any other API or data source?](https://www.upwork.com/services/product/development-it-a-custom-mcp-server-to-connect-your-ai-agent-to-any-api-or-data-source-2052501339860391668)**
+
+---
+
 ## Features
 
 - Get SOL balance for any wallet address
